@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ClassLibraryTask/ClassLibraryTask.csproj" />
+  <Project Path="Models/Models.csproj" />
+</Solution>
